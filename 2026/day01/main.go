@@ -2,26 +2,12 @@ package main
 
 import (
 	"fmt"
-	"log"
-	"os"
-	"strconv"
-	"strings"
+
+	"github.com/r0uxx/advent-of-code/internal/aoc"
 )
 
 func main() {
-	data, err := os.ReadFile("input.txt")
-	if err != nil {
-		log.Fatal(err)
-	}
-
-	numbers := []int{}
-	for word := range strings.FieldsSeq(string(data)) {
-		number, err := strconv.Atoi(word)
-		if err != nil {
-			log.Fatalf("Got: %q", word)
-		}
-		numbers = append(numbers, number)
-	}
+	numbers := aoc.ReadInts("input.txt")
 
 	fmt.Println("Part 1:", part1(numbers))
 	fmt.Println("Part 2:", part2(numbers))
