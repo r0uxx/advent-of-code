@@ -24,3 +24,12 @@ func ReadInts(path string) []int {
 
 	return numbers
 }
+
+func ReadInput(path string) string {
+	data, err := os.ReadFile(path)
+	if err != nil {
+		log.Fatal(err)
+	}
+
+	return string(data)
+}
