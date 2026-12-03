@@ -9,5 +9,5 @@ import (
 func main() {
 	treeMap := aoc.ReadGrid("input.txt")
 	fmt.Println("Part 1:", part1(treeMap))
-	// fmt.Println("Part 2:", part2(robotProgramRunes))
+	fmt.Println("Part 2:", part2(treeMap))
 }
