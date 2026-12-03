@@ -33,3 +33,12 @@ func ReadInput(path string) string {
 
 	return string(data)
 }
+
+func ReadGrid(path string) [][]rune {
+	grid := [][]rune{}
+	for line := range strings.FieldsSeq(ReadInput(path)) {
+		grid = append(grid, []rune(line))
+	}
+
+	return grid
+}
